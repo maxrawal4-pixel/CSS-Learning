@@ -1,0 +1,38 @@
+/* h1{
+    color:blue;
+}
+p{
+    color:greenyellow;
+    margin:20px
+}
+button{
+    background-color:blue;
+    color:chartreuse;
+    margin:auto;
+    
+} */
+h1{
+    color:blue;
+    text-align:center;
+    font-weight:bold;
+    text-decoration:underline;
+}
+h2{
+    color:chartreuse;
+    text-align:left;
+    text-decoration:overline;
+    text-decoration:line-through blue;
+}
+h3{
+    color:lightcoral;
+    text-align:right;
+    text-decoration:underline;
+}
+button{
+    background-color:black;
+    color:chartreuse;
+    font-weight:bold;
+    border: 2px solid white;
+    padding: 10px 20px;
+    
+}
