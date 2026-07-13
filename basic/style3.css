@@ -1,0 +1,89 @@
+/* id selector */
+ #signup {
+    background-color:blue;
+    color:white;
+}
+
+#login {
+    background-color:green;
+    color:white;
+}
+
+/* class selector in css */
+ .login {
+    background-color:yellow;
+    color:black;
+}
+h2+p{
+    color:blue;
+    background-color:magenta;
+}
+
+h2>button{
+    background-color:orange;
+    color:black;
+}
+/* input[type=text]{
+    background-color:lime;
+    color:blue;
+}
+input[type=password]{
+    background-color:lightblue;
+    color:chartreuse */
+/* }  */
+
+input[type=text]:hover {
+    background-color:black;
+    color:white;
+}
+input[type=password]:hover {
+    background-color:yellow;
+    color:blue;
+}
+button:active {
+    background-color:green;
+    color:white;
+}
+/* input[type=radio]:checked {
+    background-color:blue;
+    color:red;
+    font-weight:bold; */
+/* } */
+input[type=rdio]:checked+label{
+    background-color:blue;
+    color:red;
+    font-weight:bold;
+}
+div:nth-of-type(2n){
+    background-color:blue;
+    color:white;
+}
+
+div{
+    height:auto;
+    width:300px;
+    border-style:solid;
+    border-width:5px;
+    border-color:black;
+    background-color:green;
+    color:white;
+
+}
+h1{
+    color:blue;
+    background-color:yellow;
+    border-style:solid;
+    border-width:5px;
+    border-color:black;
+    border-right-style:dashed;
+    border-bottom-style:dotted;
+}
+
+button{
+    height: 50px;
+    width:200px;
+    border-radius:300px;
+    border-color:black;
+    border-style:solid;
+    border-width:5px;
+}
