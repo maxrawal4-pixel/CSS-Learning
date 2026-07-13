@@ -5,7 +5,7 @@
 ![CSS](https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Learning-success?style=for-the-badge)
-![GitHub](https://img.shields.io/github/last-commit/YOUR_USERNAME/YOUR_REPOSITORY?style=for-the-badge)
+
 
 ### 🚀 My journey to mastering CSS, one project at a time.
 
@@ -44,22 +44,7 @@ My goal is to build a strong foundation in CSS and create responsive, beautiful 
 
 ## 📂 Repository Structure
 
-```
-CSS-Learning/
-│
-├── Day-01/
-├── Day-02/
-├── Day-03/
-├── Projects/
-│   ├── Login Form
-│   ├── Landing Page
-│   ├── Cards
-│   ├── Navigation Bar
-│   └── Portfolio UI
-│
-├── Images/
-└── README.md
-```
+
 
 ---
 
@@ -167,6 +152,6 @@ If you like this repository,
 
 *"Every great developer was once a beginner. Keep learning, keep building."*
 
-Made with ❤️ by **YOUR NAME**
+Made with ❤️ by **MAX RAWAL**
 
 </div>
